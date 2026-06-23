@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2024-01-01",
+  "addresses": [
+    "0x0000000000000000000000000000000000000000"
+  ],
+  "description": "Seed blocklist with placeholder address. Replace with real scam addresses from ScamSniffer, MetaMask blocklist, or community sources."
+}
